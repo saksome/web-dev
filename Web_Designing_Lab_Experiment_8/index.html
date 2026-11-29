@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>My Portfolio | Web Designing Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WEB DESIGNING LAB · EXPERIMENT 8</p>
+        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h2>Aspiring Web Developer</h2>
+        <p class="intro">I create clean, responsive and user-friendly websites using modern web technologies.</p>
+        <a class="btn" href="#projects">View My Work</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="code-card"><span>&lt;/&gt;</span><p>Design. Develop. Create.</p></div></div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-copy">I am a student interested in web design and development. I enjoy building websites, learning new technologies and turning ideas into useful digital experiences.</p>
+        <div class="skills">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">WHAT I'VE BEEN WORKING ON</p>
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-icon">01</div>
+          <h3>Portfolio Website</h3>
+          <p>A personal website to introduce myself and showcase my work.</p>
+          <span class="tag">HTML · CSS · JS</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">02</div>
+          <h3>Contact Form</h3>
+          <p>A responsive contact form with input fields and validation.</p>
+          <span class="tag">HTML · CSS · JavaScript</span>
+        </article>
+        <article class="project-card">
+          <div class="project-icon">03</div>
+          <h3>Landing Page</h3>
+          <p>A modern landing page layout designed for different screen sizes.</p>
+          <span class="tag">Responsive Design</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-copy">Have a question or want to work together? Send me a message.</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+          <button class="btn" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. Created for Web Designing Lab.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
