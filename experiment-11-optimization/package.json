@@ -1,0 +1,17 @@
+{
+  "name": "experiment-11-optimization",
+  "version": "1.0.0",
+  "scripts": {
+    "minify:css": "cleancss -o dist/styles.min.css src/styles.css",
+    "minify:js": "terser src/app.js -c -m -o dist/app.min.js",
+    "build": "mkdir -p dist && npm run minify:css && npm run minify:js",
+    "start": "npm run build && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.3",
+    "terser": "^5.36.0"
+  }
+}

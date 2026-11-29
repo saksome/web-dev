@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment 11 - Optimized Website</title>
+  <!-- Load minified CSS -->
+  <link rel="stylesheet" href="/dist/styles.min.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Experiment 11: Web Performance Optimization</h1>
+    <p>Caching • CSS/JS Minification • Image Lazy Loading</p>
+    <!-- Above-the-fold image loads immediately -->
+    <img src="https://picsum.photos/id/1015/800/400" alt="Hero Banner" width="800" height="400" />
+  </header>
+
+  <main class="gallery">
+    <h2>Lazy-Loaded Image Gallery (Scroll Down)</h2>
+    <div class="spacer">Scroll down to trigger network requests for lazy images ↓</div>
+
+    <!-- Off-screen images use loading="lazy" -->
+    <figure>
+      <img src="https://picsum.photos/id/1018/600/400" alt="Mountain Valley" width="600" height="400" loading="lazy" decoding="async" />
+      <figcaption>Image 1 (Lazy Loaded)</figcaption>
+    </figure>
+    <figure>
+      <img src="https://picsum.photos/id/1025/600/400" alt="Forest Trail" width="600" height="400" loading="lazy" decoding="async" />
+      <figcaption>Image 2 (Lazy Loaded)</figcaption>
+    </figure>
+    <figure>
+      <img src="https://picsum.photos/id/1035/600/400" alt="Waterfall" width="600" height="400" loading="lazy" decoding="async" />
+      <figcaption>Image 3 (Lazy Loaded)</figcaption>
+    </figure>
+  </main>
+
+  <!-- Load minified JS with defer -->
+  <script src="/dist/app.min.js" defer></script>
+</body>
+</html>
