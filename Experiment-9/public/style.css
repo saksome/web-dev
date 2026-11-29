@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--bg:#0b1020;--panel:#141d32;--text:#f1f4ff;--muted:#a9b4ca;--accent:#91a9ff;--line:#34415d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 15% 15%,#24345b 0,transparent 35%),var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;display:grid;place-items:center;padding:30px}
+.shell{width:min(100%,1000px);display:grid;grid-template-columns:1fr 420px;gap:70px;align-items:center}
+.eyebrow{color:var(--accent);font-size:.75rem;font-weight:700;letter-spacing:.15em;margin-bottom:18px}
+h1{font:700 clamp(2.8rem,6vw,4.5rem)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.04em}
+h1 span{color:var(--accent)}
+.lead,.muted{color:var(--muted);line-height:1.7;margin-top:22px;max-width:420px}
+.tech{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.tech span{border:1px solid #91a9ff55;background:#91a9ff12;color:#d5deff;padding:7px 12px;border-radius:30px;font-size:.82rem}
+.panel{background:var(--panel);border:1px solid #ffffff17;border-radius:20px;padding:30px;box-shadow:0 25px 80px #0006}
+.tabs{display:flex;gap:8px;background:#0b1020;padding:5px;border-radius:10px;margin-bottom:25px}
+.tab{width:50%;padding:10px;border:0;border-radius:7px;background:transparent;color:var(--muted);font:600 .9rem 'DM Sans';cursor:pointer}
+.tab.active{background:#263657;color:white}
+.field{display:grid;gap:8px;margin-bottom:17px}
+label{font-size:.88rem;font-weight:600}
+input{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:9px;background:#0b1020;color:white;font:inherit}
+input:focus{outline:2px solid var(--accent);border-color:transparent}
+.primary{width:100%;border:0;border-radius:9px;padding:13px;background:linear-gradient(120deg,#91a9ff,#a995ff);color:#10172b;font:700 1rem 'DM Sans';cursor:pointer;margin-top:7px}
+.primary:hover{filter:brightness(1.08)}
+.status{min-height:24px;margin-top:14px;font-size:.88rem;color:#ffb8b8}
+.footnote{border-top:1px solid #ffffff15;padding-top:18px;margin-top:25px;color:var(--muted);font-size:.76rem;line-height:1.6}
+.hidden{display:none!important}
+.user-icon{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#193f35;color:#9bf0c6;font-size:1.6rem;margin-bottom:20px}
+h2{font:600 1.7rem 'Space Grotesk';margin-bottom:5px}
+.success-note{color:#9bf0c6;font-size:.9rem;margin:25px 0 12px}
+@media(max-width:760px){.shell{grid-template-columns:1fr;gap:35px;max-width:470px}.intro{text-align:center}.lead{margin-inline:auto}.tech{justify-content:center}body{padding:22px}}

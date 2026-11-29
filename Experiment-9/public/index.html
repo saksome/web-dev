@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 9 | User Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">WEB DESIGNING LAB · EXPERIMENT 9</p>
+      <h1>Secure User<br><span>Authentication</span></h1>
+      <p class="lead">A simple authentication application built with Node.js, Express, MongoDB and JWT.</p>
+      <div class="tech"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span></div>
+    </section>
+
+    <section class="panel">
+      <div id="authView">
+        <div class="tabs">
+          <button class="tab active" id="loginTab" type="button">Login</button>
+          <button class="tab" id="registerTab" type="button">Create account</button>
+        </div>
+        <form id="authForm">
+          <div id="nameField" class="field hidden">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" minlength="2" maxlength="60" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" minlength="8" placeholder="At least 8 characters" required autocomplete="current-password">
+          </div>
+          <button class="primary" id="submitButton" type="submit">Login securely</button>
+        </form>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div id="userView" class="hidden">
+        <div class="user-icon">✓</div>
+        <p class="eyebrow">AUTHENTICATED SESSION</p>
+        <h2>Welcome, <span id="userName">User</span></h2>
+        <p class="muted" id="userEmail"></p>
+        <p class="success-note">You are logged in. Your session is verified by the server.</p>
+        <button class="primary" id="logoutButton" type="button">Logout</button>
+        <p class="status" id="userStatus" role="status" aria-live="polite"></p>
+      </div>
+      <p class="footnote">Passwords are hashed before storage. Authentication tokens are stored in an HTTP-only cookie.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
