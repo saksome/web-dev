@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment 10 - Static Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Experiment 10: Static Deployment</h1>
+    <p>Deployed via GitHub Continuous Deployment on <strong>Netlify</strong>.</p>
+    <p id="timestamp"></p>
+  </main>
+  <script>
+    document.getElementById("timestamp").textContent =
+      "Loaded at: " + new Date().toLocaleString();
+  </script>
+</body>
+</html>
